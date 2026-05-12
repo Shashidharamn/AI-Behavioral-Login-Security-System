@@ -2,3 +2,5 @@
 *.pkl
 error.log
 __pycache__/
+nikhi_lock.txt
+gemini-clone/src/assets/react.svg

@@ -84,8 +84,8 @@ def unlock_account(username):
 
 
 def send_otp_email(receiver_email, otp, subject="Login OTP", body=None):
-    sender_email = "shashidharamnshashidharamn@gmail.com"
-    app_password = "yotmbclvwuwpvtso"
+    sender_email = ""
+    app_password = ""
     text = body if body else f"Your OTP is: {otp}"
     msg = MIMEText(text)
     msg["Subject"] = subject
